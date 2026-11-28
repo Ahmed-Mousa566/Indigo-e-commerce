@@ -3,6 +3,8 @@ import 'package:e_commerce/feature/home/presentation/views/widgets/custom_home_a
 import 'package:e_commerce/feature/home/presentation/views/widgets/home_header.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/photo_offer.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/search_bar.dart';
+import 'package:e_commerce/feature/home/presentation/views/widgets/today_deal_header.dart';
+
 import 'package:flutter/material.dart';
 
 class HomeViewBody extends StatelessWidget {
@@ -11,19 +13,23 @@ class HomeViewBody extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const Scaffold(
-      body: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          CustomHomeAppbar(title: "Home"),
-          SizedBox(height: 8),
-          HomeHeader(),
-          SizedBox(height: 8),
-          SearchFailed(),
-          SizedBox(height: 8),
-          PhotoOffer(),
-          CategoriesSection(),
-          
-        ],
+      body: Padding(
+        padding: EdgeInsets.symmetric(horizontal: 16.0),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            CustomHomeAppbar(title: "Home"),
+            SizedBox(height: 8),
+            HomeHeader(),
+            SizedBox(height: 8),
+            SearchFailed(),
+            SizedBox(height: 8),
+            PhotoOffer(),
+            CategoriesSection(),
+            TodayDealHeader(),
+            
+          ],
+        ),
       ),
     );
   }
