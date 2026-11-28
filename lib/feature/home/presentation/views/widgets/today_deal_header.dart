@@ -7,26 +7,28 @@ class TodayDealHeader extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Row(
-      children: [
-        const CustomText(text: "Today's Deals", 
-        color: Colors.black,
-        size:20 ,
-        ),
-        Spacer(),
-        
-        GestureDetector(
-          onTap: null,
-          child: const CustomText(
-            text: 'See all',
-            color: Constant.kLinkColor,
-            size: 16,
-            fontWeight: FontWeight.w600,
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 16.0),
+      child: Row(
+        children: [
+          const CustomText(
+            text: "Today's Deals",
+            color: Colors.black,
+            size: 20,
           ),
-        ),
+          Spacer(),
 
-      ],
+          GestureDetector(
+            onTap: null,
+            child: const CustomText(
+              text: 'See all',
+              color: Constant.kLinkColor,
+              size: 16,
+              fontWeight: FontWeight.w600,
+            ),
+          ),
+        ],
+      ),
     );
   }
 }
-  

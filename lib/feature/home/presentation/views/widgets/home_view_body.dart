@@ -1,6 +1,6 @@
 import 'package:e_commerce/feature/home/presentation/views/widgets/categories_section.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/custom_home_appbar.dart';
-import 'package:e_commerce/feature/home/presentation/views/widgets/deal_item.dart';
+import 'package:e_commerce/feature/home/presentation/views/widgets/deal_list.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/home_header.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/photo_offer.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/search_bar.dart';
@@ -8,29 +8,28 @@ import 'package:e_commerce/feature/home/presentation/views/widgets/today_deal_he
 
 import 'package:flutter/material.dart';
 
+// page padding 16
 class HomeViewBody extends StatelessWidget {
   const HomeViewBody({super.key});
 
   @override
   Widget build(BuildContext context) {
     return const Scaffold(
-      body: Padding(
-        padding: EdgeInsets.symmetric(horizontal: 16.0),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            CustomHomeAppbar(title: "Home"),
-            SizedBox(height: 8),
-            HomeHeader(),
-            SizedBox(height: 8),
-            SearchFailed(),
-            SizedBox(height: 8),
-            PhotoOffer(),
-            CategoriesSection(),
-            TodayDealHeader(),
-            DealItem(),
-          ],
-        ),
+      body: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          CustomHomeAppbar(title: "Home"),
+          SizedBox(height: 8),
+          HomeHeader(),
+          SizedBox(height: 8),
+          SearchFailed(),
+          SizedBox(height: 8),
+          PhotoOffer(),
+          CategoriesSection(),
+          TodayDealHeader(),
+          SizedBox(height: 12),
+          TodayDealsList(),
+        ],
       ),
     );
   }

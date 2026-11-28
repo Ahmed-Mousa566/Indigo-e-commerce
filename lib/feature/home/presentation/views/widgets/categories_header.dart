@@ -9,20 +9,23 @@ class CategoriesHeader extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Row(
-      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-      children: [
-        CustomText(text: 'Categories', color: Colors.black, size: 20),
-        GestureDetector(
-          onTap: onTap,
-          child: CustomText(
-            text: 'See all',
-            color: Constant.kLinkColor,
-            size: 16,
-            fontWeight: FontWeight.w600,
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 16.0),
+      child: Row(
+        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        children: [
+          CustomText(text: 'Categories', color: Colors.black, size: 20),
+          GestureDetector(
+            onTap: onTap,
+            child: CustomText(
+              text: 'See all',
+              color: Constant.kLinkColor,
+              size: 16,
+              fontWeight: FontWeight.w600,
+            ),
           ),
-        ),
-      ],
+        ],
+      ),
     );
   }
 }

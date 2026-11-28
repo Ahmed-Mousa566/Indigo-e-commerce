@@ -1,5 +1,4 @@
 
-import 'package:e_commerce/feature/home/presentation/views/widgets/add_button.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/deal_details.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/deal_image.dart';
 import 'package:flutter/material.dart';

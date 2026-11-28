@@ -61,6 +61,7 @@ class DealDetails extends StatelessWidget {
               ),
             ],
           ),
+          SizedBox(height: 4,),
           AddButton()
         ]
       ),
