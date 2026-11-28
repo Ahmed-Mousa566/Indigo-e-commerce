@@ -1,5 +1,6 @@
 import 'package:e_commerce/core/utils/constant.dart';
 import 'package:e_commerce/core/utils/widgets/custm_text.dart';
+import 'package:e_commerce/feature/home/presentation/views/widgets/add_button.dart';
 import 'package:flutter/material.dart';
 
 class DealDetails extends StatelessWidget {
@@ -60,6 +61,7 @@ class DealDetails extends StatelessWidget {
               ),
             ],
           ),
+          AddButton()
         ]
       ),
   
