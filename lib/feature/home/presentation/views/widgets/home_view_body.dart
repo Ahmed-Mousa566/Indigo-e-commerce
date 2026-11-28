@@ -1,5 +1,6 @@
 import 'package:e_commerce/feature/home/presentation/views/widgets/categories_section.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/custom_home_appbar.dart';
+import 'package:e_commerce/feature/home/presentation/views/widgets/deal_item.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/home_header.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/photo_offer.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/search_bar.dart';
@@ -27,7 +28,7 @@ class HomeViewBody extends StatelessWidget {
             PhotoOffer(),
             CategoriesSection(),
             TodayDealHeader(),
-            
+            DealItem(),
           ],
         ),
       ),
