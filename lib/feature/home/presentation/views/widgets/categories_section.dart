@@ -10,7 +10,7 @@ class CategoriesSection extends StatelessWidget {
   Widget build(BuildContext context) {
     return const Column(
       children: [
-        CategoriesHeader(),
+        CategoriesHeader(text: "Categories"),
         SizedBox(height: 12),
         CategoriesList(categories: dummyCategories),
       ],
