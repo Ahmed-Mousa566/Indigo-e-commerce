@@ -4,8 +4,9 @@ import 'package:e_commerce/feature/home/presentation/views/widgets/add_button.da
 import 'package:flutter/material.dart';
 
 class DealDetails extends StatelessWidget {
-  const DealDetails({super.key, this.onPressed});
+  const DealDetails({super.key, this.onPressed, this.discount=true});
   final void Function()? onPressed;
+  final bool? discount;
 
   @override
   Widget build(BuildContext context) {
@@ -31,7 +32,7 @@ class DealDetails extends StatelessWidget {
                 size: 12,
                 fontWeight: FontWeight.w600,
               ),
-               ],
+            ],
           ),
           const SizedBox(height: 2),
           CustomText(
@@ -51,6 +52,7 @@ class DealDetails extends StatelessWidget {
                 fontWeight: FontWeight.bold,
               ),
               const SizedBox(width: 8),
+              if(discount == true )
               const Text(
                 'EGP 125',
                 style: TextStyle(
@@ -61,13 +63,10 @@ class DealDetails extends StatelessWidget {
               ),
             ],
           ),
-          SizedBox(height: 4,),
-          AddButton()
-        ]
+          SizedBox(height: 4),
+          AddButton(),
+        ],
       ),
-  
     );
-    
   }
-  }
-
+}
