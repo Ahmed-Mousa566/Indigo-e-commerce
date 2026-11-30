@@ -1,8 +1,8 @@
 import 'package:e_commerce/feature/home/presentation/views/widgets/deal_item.dart';
 import 'package:flutter/material.dart';
 
-class TodayDealsList extends StatelessWidget {
-  const TodayDealsList({super.key});
+class DealsList extends StatelessWidget {
+  const DealsList({super.key});
 
   @override
   Widget build(BuildContext context) {

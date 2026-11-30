@@ -2,8 +2,8 @@ import 'package:e_commerce/core/utils/constant.dart';
 import 'package:e_commerce/core/utils/widgets/custm_text.dart';
 import 'package:flutter/material.dart';
 
-class TodayDealHeader extends StatelessWidget {
-  const TodayDealHeader({super.key});
+class DealHeader extends StatelessWidget {
+  const DealHeader({super.key});
 
   @override
   Widget build(BuildContext context) {
