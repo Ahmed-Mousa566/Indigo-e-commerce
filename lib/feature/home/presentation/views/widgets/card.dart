@@ -1,9 +1,9 @@
-import 'package:e_commerce/feature/home/presentation/views/widgets/deal_details.dart';
-import 'package:e_commerce/feature/home/presentation/views/widgets/deal_image.dart';
+import 'package:e_commerce/feature/home/presentation/views/widgets/card_details.dart';
+import 'package:e_commerce/feature/home/presentation/views/widgets/card_image.dart';
 import 'package:flutter/material.dart';
 
-class DealItem extends StatelessWidget {
-  const DealItem({super.key, this.onPressed});
+class Card extends StatelessWidget {
+  const Card({super.key, this.onPressed});
   final void Function()? onPressed;
 
   @override
@@ -23,7 +23,7 @@ class DealItem extends StatelessWidget {
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
-        children: [const DealImage(), DealDetails()],
+        children: [const CardImage(), CardDetails()],
       ),
     );
   }

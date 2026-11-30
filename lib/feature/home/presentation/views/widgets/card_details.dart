@@ -3,8 +3,8 @@ import 'package:e_commerce/core/utils/widgets/custm_text.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/add_button.dart';
 import 'package:flutter/material.dart';
 
-class DealDetails extends StatelessWidget {
-  const DealDetails({super.key, this.onPressed, this.discount=true});
+class CardDetails extends StatelessWidget {
+  const CardDetails({super.key, this.onPressed, this.discount = true});
   final void Function()? onPressed;
   final bool? discount;
 
@@ -52,15 +52,15 @@ class DealDetails extends StatelessWidget {
                 fontWeight: FontWeight.bold,
               ),
               const SizedBox(width: 8),
-              if(discount == true )
-              const Text(
-                'EGP 125',
-                style: TextStyle(
-                  color: Colors.grey,
-                  fontSize: 12,
-                  decoration: TextDecoration.lineThrough,
+              if (discount == true)
+                const Text(
+                  'EGP 125',
+                  style: TextStyle(
+                    color: Colors.grey,
+                    fontSize: 12,
+                    decoration: TextDecoration.lineThrough,
+                  ),
                 ),
-              ),
             ],
           ),
           SizedBox(height: 4),

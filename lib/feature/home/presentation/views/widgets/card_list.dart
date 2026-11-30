@@ -1,8 +1,8 @@
-import 'package:e_commerce/feature/home/presentation/views/widgets/deal_item.dart';
-import 'package:flutter/material.dart';
+import 'package:e_commerce/feature/home/presentation/views/widgets/card.dart';
+import 'package:flutter/material.dart' hide Card;
 
-class DealsList extends StatelessWidget {
-  const DealsList({super.key});
+class CardList extends StatelessWidget {
+  const CardList({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -13,7 +13,7 @@ class DealsList extends StatelessWidget {
         padding: const EdgeInsets.symmetric(horizontal: 16),
         itemCount: 5,
         separatorBuilder: (_, __) => const SizedBox(width: 12),
-        itemBuilder: (_, index) => DealItem(),
+        itemBuilder: (_, index) => Card(),
       ),
     );
   }

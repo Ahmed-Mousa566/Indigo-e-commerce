@@ -3,10 +3,9 @@ import 'package:e_commerce/core/utils/widgets/custm_text.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/favorite_button.dart';
 import 'package:flutter/material.dart';
 
-class DealImage extends StatelessWidget {
-  const DealImage({super.key, this.discount});
-    final int? discount;
-
+class CardImage extends StatelessWidget {
+  const CardImage({super.key, this.discount});
+  final int? discount;
 
   @override
   Widget build(BuildContext context) {
@@ -24,7 +23,7 @@ class DealImage extends StatelessWidget {
             ),
           ),
         ),
-            if (discount != null) DiscountBadge(),
+        if (discount != null) DiscountBadge(),
 
         const FavoriteButton(),
       ],
@@ -57,4 +56,3 @@ class DiscountBadge extends StatelessWidget {
     );
   }
 }
-
