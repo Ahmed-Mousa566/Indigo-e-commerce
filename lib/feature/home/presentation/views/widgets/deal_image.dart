@@ -1,5 +1,6 @@
 import 'package:e_commerce/core/utils/constant.dart';
 import 'package:e_commerce/core/utils/widgets/custm_text.dart';
+import 'package:e_commerce/feature/home/presentation/views/widgets/favorite_button.dart';
 import 'package:flutter/material.dart';
 
 class DealImage extends StatelessWidget {
@@ -22,6 +23,7 @@ class DealImage extends StatelessWidget {
           ),
         ),
         const DiscountBadge(),
+        const FavoriteButton(),
       ],
     );
   }
@@ -52,3 +54,4 @@ class DiscountBadge extends StatelessWidget {
     );
   }
 }
+
