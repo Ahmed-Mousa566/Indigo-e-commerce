@@ -1,8 +1,6 @@
-
 import 'package:e_commerce/feature/home/presentation/views/widgets/deal_details.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/deal_image.dart';
 import 'package:flutter/material.dart';
-
 
 class DealItem extends StatelessWidget {
   const DealItem({super.key, this.onPressed});
@@ -17,21 +15,16 @@ class DealItem extends StatelessWidget {
         borderRadius: BorderRadius.circular(16),
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withAlpha(1),
-            blurRadius: 10,
-            offset: const Offset(0, 4),
+            color: Colors.black.withAlpha(70),
+            blurRadius: 5,
+            offset: const Offset(4, 4),
           ),
         ],
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
-        children: [const DealImage(),
-        DealDetails(),
-        
-        
-        ],
+        children: [const DealImage(), DealDetails()],
       ),
     );
   }
 }
-

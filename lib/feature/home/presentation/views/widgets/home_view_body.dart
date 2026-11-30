@@ -15,21 +15,23 @@ class HomeViewBody extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const Scaffold(
-      body: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          CustomHomeAppbar(title: "Home"),
-          SizedBox(height: 8),
-          HomeHeader(),
-          SizedBox(height: 8),
-          SearchFailed(),
-          SizedBox(height: 8),
-          PhotoOffer(),
-          CategoriesSection(),
-          TodayDealHeader(),
-          SizedBox(height: 12),
-          TodayDealsList(),
-        ],
+      body: SingleChildScrollView(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            CustomHomeAppbar(title: "Home"),
+            SizedBox(height: 8),
+            HomeHeader(),
+            SizedBox(height: 8),
+            SearchFailed(),
+            SizedBox(height: 8),
+            PhotoOffer(),
+            CategoriesSection(),
+            TodayDealHeader(),
+            SizedBox(height: 12),
+            TodayDealsList(),
+          ],
+        ),
       ),
     );
   }
