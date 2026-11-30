@@ -28,7 +28,10 @@ class HomeViewBody extends StatelessWidget {
             PhotoOffer(),
             CategoriesSection(),
             DealSection(),
+            SizedBox(height: 20),
+
             FeaturedSection(),
+            SizedBox(height: 50),
           ],
         ),
       ),

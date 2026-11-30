@@ -10,7 +10,7 @@ class DealSection extends StatelessWidget {
     return const Column(
       children: [
         CategoriesHeader(text: "Today's deals"),
-        SizedBox(height: 12),
+        SizedBox(height: 8),
         CardList(),
       ],
     );

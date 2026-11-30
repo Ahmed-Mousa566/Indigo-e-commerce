@@ -23,7 +23,7 @@ class Card extends StatelessWidget {
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
-        children: [const CardImage(), CardDetails()],
+        children: [const CardImage(), CardDetails(discount: false)],
       ),
     );
   }
