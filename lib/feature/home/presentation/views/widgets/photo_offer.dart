@@ -8,7 +8,7 @@ class PhotoOffer extends StatelessWidget {
     return Image.asset(
       "assets/images/Background+Shadow.png",
       width: double.infinity,
-      height: 200,
+      height: 150,
       fit: BoxFit.fill,
     );
   }

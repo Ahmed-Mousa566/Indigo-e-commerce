@@ -15,7 +15,7 @@ class DealImage extends StatelessWidget {
           child: ClipRRect(
             borderRadius: BorderRadius.circular(16),
             child: Container(
-              height: 150,
+              height: 120,
               width: double.infinity,
               color: Colors.white,
               child: Image.asset('assets/images/Margin.png', fit: BoxFit.fill),
