@@ -1,5 +1,4 @@
 import 'package:e_commerce/feature/Auth/presentation/views/auth_view.dart';
-import 'package:e_commerce/feature/home/presentation/views/home_view.dart';
 import 'package:e_commerce/feature/layout/presentation/views/layout_view.dart';
 import 'package:e_commerce/feature/splach/presentation/views/splach_view.dart';
 import 'package:go_router/go_router.dart';

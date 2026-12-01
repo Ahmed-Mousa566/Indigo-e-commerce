@@ -17,7 +17,7 @@ class CustomBottomNav extends StatelessWidget {
 
   BottomNavigationBarItem _item(IconData icon, String label, {int count = 0}) {
     return BottomNavigationBarItem(
-      icon: NavBarIcon(icon: icon, count: count),
+      icon: NavBadgeIcon(icon: icon, count: count),
       label: label,
     );
   }

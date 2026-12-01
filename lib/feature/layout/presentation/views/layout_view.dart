@@ -31,7 +31,6 @@ class _LayoutViewState extends State<LayoutView> {
       bottomNavigationBar: CustomBottomNav(
         currentIndex: currentIndex,
         onTap: _changeTab,
-        // TODO: take these counts from Wishlist / Cart state
         wishlistCount: 3,
         cartCount: 2,
       ),
