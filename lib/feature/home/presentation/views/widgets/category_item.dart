@@ -1,3 +1,4 @@
+import 'package:e_commerce/core/utils/category_icons.dart';
 import 'package:e_commerce/core/utils/constant.dart';
 import 'package:e_commerce/core/utils/widgets/custm_text.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/category_model.dart';
@@ -8,17 +9,7 @@ class CategoryItem extends StatelessWidget {
   final CategoryModel category;
   final VoidCallback? onTap;
 
-  static const Map<String, IconData> _icons = {
-    'fashion': Icons.checkroom,
-    'electronics': Icons.headphones,
-    'home': Icons.chair_outlined,
-    'beauty': Icons.spa_outlined,
-    'sports': Icons.fitness_center,
-    'books': Icons.menu_book_outlined,
-    'baby': Icons.child_care_outlined,
-  };
 
-  IconData get _icon => _icons[category.slug] ?? Icons.category_outlined;
 
   Widget _buildCircle() {
     return Container(
@@ -35,7 +26,7 @@ class CategoryItem extends StatelessWidget {
           ),
         ],
       ),
-      child: Icon(_icon, color: Constant.kPrimaryColor, size: 26),
+      child: Icon(categoryIcon(category.slug), color: Constant.kPrimaryColor, size: 26),
     );
   }
 

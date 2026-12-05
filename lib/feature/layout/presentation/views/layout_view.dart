@@ -1,4 +1,5 @@
 import 'package:e_commerce/core/utils/widgets/custm_text.dart';
+import 'package:e_commerce/feature/categories/presentation/views/widgets/categories_view_body.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/home_view_body.dart';
 import 'package:e_commerce/feature/layout/presentation/views/widgets/custom_bottom_nav.dart';
 import 'package:flutter/material.dart';
@@ -15,7 +16,7 @@ class _LayoutViewState extends State<LayoutView> {
 
   final List<Widget> pages = const [
     HomeViewBody(),
-    CustomText(text: 'Categories',color: Colors.black,),
+    CategoriesViewBody(),
     CustomText(text: 'Wishlist'),
     CustomText(text: 'Cart'),
     CustomText(text: 'Profile'),
