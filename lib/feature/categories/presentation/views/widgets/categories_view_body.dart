@@ -1,10 +1,38 @@
-import 'package:flutter/widgets.dart';
+import 'package:e_commerce/core/utils/constant.dart';
+import 'package:e_commerce/core/utils/widgets/custm_text.dart';
+import 'package:e_commerce/feature/categories/presentation/views/widgets/category_listview_bar.dart';
+import 'package:e_commerce/feature/home/presentation/views/widgets/category_model.dart';
+import 'package:flutter/material.dart';
 
-class CategoriesViewBody extends StatelessWidget {
+class CategoriesViewBody extends StatefulWidget {
   const CategoriesViewBody({super.key});
 
   @override
+  State<CategoriesViewBody> createState() => _CategoriesViewBodyState();
+}
+
+class _CategoriesViewBodyState extends State<CategoriesViewBody> {
+  int selectedIndex = 0;
+
+  void _select(int index) => setState(() => selectedIndex = index);
+
+
+
+  @override
   Widget build(BuildContext context) {
-    return const Placeholder();
+    return Scaffold(
+      backgroundColor: Constant.kBackground,
+      body: SafeArea(
+        child: Row(
+          children: [
+            CategoryListViewBar(
+              categories: dummyCategories,
+              selectedIndex: selectedIndex,
+              onSelected: _select,
+            ),
+          ],
+        ),
+      ),
+    );
   }
 }

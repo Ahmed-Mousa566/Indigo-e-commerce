@@ -2,8 +2,8 @@ import 'package:e_commerce/feature/categories/presentation/views/widgets/categor
 import 'package:e_commerce/feature/home/presentation/views/widgets/category_model.dart';
 import 'package:flutter/material.dart';
 
-class CategorySideBar extends StatelessWidget {
-  const CategorySideBar({
+class CategoryListViewBar extends StatelessWidget {
+  const CategoryListViewBar({
     super.key,
     required this.categories,
     required this.selectedIndex,
