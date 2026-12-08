@@ -4,8 +4,9 @@ import 'package:e_commerce/feature/home/presentation/views/widgets/favorite_butt
 import 'package:flutter/material.dart';
 
 class CardImage extends StatelessWidget {
-  const CardImage({super.key, this.discount});
+  const CardImage({super.key, this.discount, required this.image});
   final int? discount;
+  final Image image;
 
   @override
   Widget build(BuildContext context) {
@@ -19,8 +20,7 @@ class CardImage extends StatelessWidget {
               height: 120,
               width: double.infinity,
               color: Colors.white,
-              child: Image.asset('assets/images/Margin.png',
-               fit: BoxFit.cover),
+              child: image 
             ),
           ),
         ),
