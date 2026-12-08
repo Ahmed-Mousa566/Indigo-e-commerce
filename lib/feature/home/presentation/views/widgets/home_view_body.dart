@@ -1,5 +1,5 @@
 import 'package:e_commerce/feature/home/presentation/views/widgets/categories_section.dart';
-import 'package:e_commerce/feature/home/presentation/views/widgets/custom_home_appbar.dart';
+import 'package:e_commerce/feature/home/presentation/views/widgets/custom_appbar.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/deal_section.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/featured_section.dart';
 import 'package:e_commerce/feature/home/presentation/views/widgets/home_header.dart';
@@ -15,14 +15,11 @@ class HomeViewBody extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const Scaffold(
-      appBar: PreferredSize(
-        preferredSize: const Size.fromHeight(60),
-        child: CustomHomeAppbar(title: "Home"),
-      ),
       body: SingleChildScrollView(
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+            CustomAppbar(title: "Home"),
             SizedBox(height: 8),
             HomeHeader(),
             SizedBox(height: 8),
